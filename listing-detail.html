@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Property Details | Broker</title>
+<meta name="description" content="View full property details, amenities and agent contact information on Broker.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><text y=%2218%22 font-size=%2218%22>🏠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-links">
+      <span>📍 Serving Kampala, Entebbe, Wakiso &amp; all Uganda</span>
+      <span>Mon – Sat, 8:00am – 6:00pm</span>
+    </div>
+    <div class="topbar-links">
+      <a href="tel:+256785986846">📞 0785 986 846</a>
+      <a href="mailto:info@broker.com">✉ info@broker.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      Broker<span class="dot">.</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Browse Listings</a>
+      <a href="list-property.html">List Your Property</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="list-property.html" class="btn btn-ghost btn-sm">List Property</a>
+      <a href="listings.html" class="btn btn-dark btn-sm">Browse Listings</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Browse Listings</a>
+    <a href="list-property.html">List Your Property</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="listings.html" class="btn btn-dark">Browse Listings</a>
+  </div>
+</header>
+
+<div class="container" style="margin-top:22px;">
+  <div class="breadcrumb" style="color:var(--color-text-muted);">
+    <a href="index.html" style="color:var(--color-primary);">Home</a> / <a href="listings.html" style="color:var(--color-primary);">Listings</a> / <span id="crumbTitle">Property</span>
+  </div>
+</div>
+
+<section class="section" id="detailSection" style="display:none;">
+  <div class="container">
+    <div class="gallery" id="gallery"></div>
+
+    <div class="detail-layout">
+      <div>
+        <div class="detail-head">
+          <div>
+            <span class="tag" id="detailTag" style="position:static; display:inline-block; margin-bottom:10px;"></span>
+            <h1 id="detailTitle"></h1>
+            <div class="property-location" id="detailLocation"></div>
+          </div>
+          <div class="detail-price" id="detailPrice"></div>
+        </div>
+
+        <div class="detail-stats" id="detailStats"></div>
+
+        <div class="detail-section">
+          <h3>Description</h3>
+          <p id="detailDescription" style="color:var(--color-text-muted);"></p>
+        </div>
+
+        <div class="detail-section">
+          <h3>Amenities &amp; Features</h3>
+          <ul class="amenity-grid" id="amenityGrid"></ul>
+        </div>
+
+        <div class="detail-section">
+          <h3>Location</h3>
+          <div class="map-box" id="mapBox"></div>
+        </div>
+      </div>
+
+      <div class="agent-card">
+        <div class="testi-avatar" id="agentAvatar"></div>
+        <h4 id="agentName"></h4>
+        <div class="role">Broker Real Estate Agent</div>
+        <div class="agent-contact-row">📞 <a id="agentPhone" href="#"></a></div>
+        <div class="agent-contact-row">✉ <a id="agentEmail" href="#"></a></div>
+        <a href="tel:+256785986846" class="btn btn-dark btn-block" style="margin-top:16px;">Call Now</a>
+        <form id="inquiryForm">
+          <input type="text" placeholder="Your Name" required>
+          <input type="tel" placeholder="Your Phone Number" required>
+          <textarea placeholder="I'm interested in this property..." rows="3" required></textarea>
+          <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="detail-section mt-40">
+      <h3>Similar Properties</h3>
+      <div class="similar-grid" id="similarGrid"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="notFoundSection" style="display:none;">
+  <div class="container text-center">
+    <h2>Property Not Found</h2>
+    <p style="color:var(--color-text-muted); margin:14px 0 24px;">The property you're looking for may have been removed or the link is incorrect.</p>
+    <a href="listings.html" class="btn btn-dark">Browse All Listings</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+          Broker<span class="dot">.</span>
+        </a>
+        <p>Uganda's modern marketplace for property sale, rent, lease and sublet listings — built to connect sellers and buyers with confidence.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">Browse Listings</a></li>
+          <li><a href="list-property.html">List Your Property</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Property Types</h4>
+        <ul class="footer-links">
+          <li><a href="listings.html?purpose=sale">For Sale</a></li>
+          <li><a href="listings.html?purpose=rent">For Rent</a></li>
+          <li><a href="listings.html?purpose=lease">For Lease</a></li>
+          <li><a href="listings.html?purpose=sublet">For Sublet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>📞 <a href="tel:+256785986846">0785 986 846</a></li>
+          <li>✉ <a href="mailto:info@broker.com">info@broker.com</a></li>
+          <li>📍 Plot 14, Kampala Road, Kampala, Uganda</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Broker. All rights reserved.</span>
+      <span>Made for property seekers across Uganda 🇺🇬 · <a href="admin.html" style="color:inherit; opacity:0.6;">Staff Login</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/detail.js"></script>
+</body>
+</html>

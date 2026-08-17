@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List Your Property | Broker</title>
+<meta name="description" content="List your property for sale, rent, lease or sublet on Broker — Uganda's modern property marketplace. It's free and takes minutes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><text y=%2218%22 font-size=%2218%22>🏠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-links">
+      <span>📍 Serving Kampala, Entebbe, Wakiso &amp; all Uganda</span>
+      <span>Mon – Sat, 8:00am – 6:00pm</span>
+    </div>
+    <div class="topbar-links">
+      <a href="tel:+256785986846">📞 0785 986 846</a>
+      <a href="mailto:info@broker.com">✉ info@broker.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      Broker<span class="dot">.</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Browse Listings</a>
+      <a href="list-property.html">List Your Property</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="list-property.html" class="btn btn-ghost btn-sm">List Property</a>
+      <a href="listings.html" class="btn btn-dark btn-sm">Browse Listings</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Browse Listings</a>
+    <a href="list-property.html">List Your Property</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="listings.html" class="btn btn-dark">Browse Listings</a>
+  </div>
+</header>
+
+<section class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / List Your Property</div>
+    <h1>List Your Property</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="max-width:880px;">
+
+    <div class="form-card" id="formWrap">
+      <div class="section-head" style="max-width:none; margin-bottom:30px;">
+        <span class="eyebrow">Free &amp; Easy</span>
+        <h2>Tell us about your property</h2>
+        <p>Fill in the details below and our team will review and publish your listing within 24 hours.</p>
+      </div>
+
+      <form id="listingForm">
+        <div class="form-group full">
+          <label>I want to</label>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="purpose" value="sale" checked><span>Sell</span></label>
+            <label class="radio-pill"><input type="radio" name="purpose" value="rent"><span>Rent Out</span></label>
+            <label class="radio-pill"><input type="radio" name="purpose" value="lease"><span>Lease Out</span></label>
+            <label class="radio-pill"><input type="radio" name="purpose" value="sublet"><span>Sublet</span></label>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label for="title">Property Title</label>
+          <input type="text" id="title" placeholder="e.g. Modern 3-Bedroom Apartment in Naguru" required>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="ptype">Property Type</label>
+            <select id="ptype" required>
+              <option value="">Select type</option>
+              <option>House</option>
+              <option>Apartment</option>
+              <option>Villa</option>
+              <option>Land</option>
+              <option>Commercial</option>
+              <option>Studio</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="district">District</label>
+            <select id="district" required>
+              <option value="">Select district</option>
+              <option>Kampala</option>
+              <option>Wakiso</option>
+              <option>Mukono</option>
+              <option>Entebbe</option>
+              <option>Jinja</option>
+              <option>Mbarara</option>
+              <option>Gulu</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="location">Location / Neighborhood</label>
+            <input type="text" id="location" placeholder="e.g. Kololo, Ntinda, Kira" required>
+          </div>
+          <div class="form-group">
+            <label for="price">Price (UGX) <span class="hint">— monthly for rent/lease/sublet</span></label>
+            <input type="number" id="price" placeholder="e.g. 3500000" required>
+          </div>
+          <div class="form-group">
+            <label for="beds">Bedrooms</label>
+            <input type="number" id="beds" min="0" placeholder="e.g. 3">
+          </div>
+          <div class="form-group">
+            <label for="baths">Bathrooms</label>
+            <input type="number" id="baths" min="0" placeholder="e.g. 2">
+          </div>
+          <div class="form-group">
+            <label for="size">Size</label>
+            <input type="number" id="size" placeholder="e.g. 200" required>
+          </div>
+          <div class="form-group">
+            <label for="sizeUnit">Size Unit</label>
+            <select id="sizeUnit">
+              <option>sqm</option>
+              <option>acres</option>
+              <option>decimals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label for="description">Description</label>
+          <textarea id="description" placeholder="Describe the property, its condition, and key selling points..." required></textarea>
+        </div>
+
+        <div class="form-group full">
+          <label for="amenities">Key Features <span class="hint">(comma-separated, e.g. Borehole, CCTV Security, Parking)</span></label>
+          <input type="text" id="amenities" placeholder="Borehole, CCTV Security, Parking">
+        </div>
+
+        <div class="form-group full">
+          <label>Photos <span class="hint">(up to 6, used on your published listing)</span></label>
+          <div class="upload-box">
+            <input type="file" id="photos" accept="image/*" multiple style="display:none;">
+            <p><strong>Click to upload</strong> or drag and drop photos here</p>
+            <p style="font-size:12.5px; margin-top:6px;">PNG or JPG, up to 6 photos</p>
+          </div>
+          <div id="uploadPreview" style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;"></div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="sellerName">Your Name</label>
+            <input type="text" id="sellerName" required>
+          </div>
+          <div class="form-group">
+            <label for="sellerPhone">Phone Number</label>
+            <input type="tel" id="sellerPhone" placeholder="07XX XXX XXX" required>
+          </div>
+          <div class="form-group full">
+            <label for="sellerEmail">Email Address</label>
+            <input type="email" id="sellerEmail" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Submit Listing for Review</button>
+      </form>
+    </div>
+
+    <div class="form-card form-success" id="successWrap">
+      <div class="check">✓</div>
+      <h2>Listing Submitted!</h2>
+      <p>Thanks — your reference number is <strong id="refNumber"></strong>. Our team will review your property and publish it within 24 hours. We'll reach out via the phone number or email you provided.</p>
+      <a href="index.html" class="btn btn-dark">Back to Home</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+          Broker<span class="dot">.</span>
+        </a>
+        <p>Uganda's modern marketplace for property sale, rent, lease and sublet listings — built to connect sellers and buyers with confidence.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">Browse Listings</a></li>
+          <li><a href="list-property.html">List Your Property</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Property Types</h4>
+        <ul class="footer-links">
+          <li><a href="listings.html?purpose=sale">For Sale</a></li>
+          <li><a href="listings.html?purpose=rent">For Rent</a></li>
+          <li><a href="listings.html?purpose=lease">For Lease</a></li>
+          <li><a href="listings.html?purpose=sublet">For Sublet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>📞 <a href="tel:+256785986846">0785 986 846</a></li>
+          <li>✉ <a href="mailto:info@broker.com">info@broker.com</a></li>
+          <li>📍 Plot 14, Kampala Road, Kampala, Uganda</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Broker. All rights reserved.</span>
+      <span>Made for property seekers across Uganda 🇺🇬 · <a href="admin.html" style="color:inherit; opacity:0.6;">Staff Login</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const uploadBox = document.querySelector('.upload-box');
+  const fileInput = document.getElementById('photos');
+  const uploadPreview = document.getElementById('uploadPreview');
+  const MAX_PHOTOS = 6;
+  let uploadedImages = [];
+
+  uploadBox.addEventListener('click', () => fileInput.click());
+
+  function resizeImage(file, maxWidth = 1000, quality = 0.75) {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = Math.min(1, maxWidth / img.width);
+          const canvas = document.createElement('canvas');
+          canvas.width = Math.round(img.width * scale);
+          canvas.height = Math.round(img.height * scale);
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          resolve(canvas.toDataURL('image/jpeg', quality));
+        };
+        img.onerror = reject;
+        img.src = e.target.result;
+      };
+      reader.onerror = reject;
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function renderPreviews() {
+    uploadPreview.innerHTML = uploadedImages.map((src, i) => `
+      <div style="position:relative; width:72px; height:72px;">
+        <img src="${src}" style="width:100%; height:100%; object-fit:cover; border-radius:8px; border:1px solid var(--color-border);">
+        <button type="button" data-remove="${i}" style="position:absolute; top:-6px; right:-6px; width:20px; height:20px; border-radius:50%; background:var(--color-danger); color:#fff; border:none; font-size:12px; line-height:1; cursor:pointer;">×</button>
+      </div>`).join('');
+    uploadBox.querySelector('p').innerHTML = uploadedImages.length
+      ? `<strong>${uploadedImages.length} photo(s) selected</strong>`
+      : '<strong>Click to upload</strong> or drag and drop photos here';
+  }
+
+  uploadPreview.addEventListener('click', (e) => {
+    const idx = e.target.dataset.remove;
+    if (idx !== undefined) {
+      uploadedImages.splice(Number(idx), 1);
+      renderPreviews();
+    }
+  });
+
+  fileInput.addEventListener('change', async () => {
+    const files = Array.from(fileInput.files).slice(0, MAX_PHOTOS - uploadedImages.length);
+    if (!files.length) return;
+    const original = uploadBox.querySelector('p').innerHTML;
+    uploadBox.querySelector('p').innerHTML = '<strong>Processing photos…</strong>';
+    try {
+      const resized = await Promise.all(files.map(f => resizeImage(f)));
+      uploadedImages = uploadedImages.concat(resized).slice(0, MAX_PHOTOS);
+      renderPreviews();
+    } catch (err) {
+      uploadBox.querySelector('p').innerHTML = original;
+      alert('Could not process one or more photos. Please try different files.');
+    }
+    fileInput.value = '';
+  });
+
+  document.getElementById('listingForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const purpose = document.querySelector('input[name="purpose"]:checked').value;
+    const amenities = document.getElementById('amenities').value
+      .split(',').map(a => a.trim()).filter(Boolean);
+
+    let submission;
+    try {
+      submission = submitListing({
+        title: document.getElementById('title').value,
+        purpose: purpose,
+        type: document.getElementById('ptype').value,
+        district: document.getElementById('district').value,
+        location: document.getElementById('location').value,
+        price: Number(document.getElementById('price').value),
+        priceUnit: purpose === 'sale' ? '' : '/month',
+        beds: Number(document.getElementById('beds').value) || 0,
+        baths: Number(document.getElementById('baths').value) || 0,
+        size: Number(document.getElementById('size').value),
+        sizeUnit: document.getElementById('sizeUnit').value,
+        images: uploadedImages,
+        description: document.getElementById('description').value,
+        amenities: amenities,
+        sellerName: document.getElementById('sellerName').value,
+        sellerPhone: document.getElementById('sellerPhone').value,
+        sellerEmail: document.getElementById('sellerEmail').value
+      });
+    } catch (err) {
+      alert('Your photos are too large to save in this demo. Please remove one or two and try again.');
+      return;
+    }
+
+    document.getElementById('refNumber').textContent = submission.refNumber;
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('successWrap').style.display = 'block';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>

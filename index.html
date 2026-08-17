@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Broker | Buy, Rent, Lease &amp; Sublet Property in Uganda</title>
+<meta name="description" content="Broker is Uganda's modern marketplace for property sale, rent, lease and sublet listings across Kampala, Entebbe, Wakiso and beyond.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><text y=%2218%22 font-size=%2218%22>🏠</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-links">
+      <span>📍 Serving Kampala, Entebbe, Wakiso &amp; all Uganda</span>
+      <span>Mon – Sat, 8:00am – 6:00pm</span>
+    </div>
+    <div class="topbar-links">
+      <a href="tel:+256785986846">📞 0785 986 846</a>
+      <a href="mailto:info@broker.com">✉ info@broker.com</a>
+    </div>
+  </div>
+</div>
+
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      Broker<span class="dot">.</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Browse Listings</a>
+      <a href="list-property.html">List Your Property</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="list-property.html" class="btn btn-ghost btn-sm">List Property</a>
+      <a href="listings.html" class="btn btn-dark btn-sm">Browse Listings</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Browse Listings</a>
+    <a href="list-property.html">List Your Property</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="listings.html" class="btn btn-dark">Browse Listings</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <span class="eyebrow">Uganda's Modern Property Marketplace</span>
+      <h1>Find, sell, rent or sublet property anywhere in Uganda</h1>
+      <p>Broker connects sellers, landlords and agents with serious buyers and tenants across Kampala, Entebbe, Wakiso, Jinja, Mbarara and beyond — for sale, rent, lease or sublet.</p>
+      <div class="hero-actions">
+        <a href="listings.html" class="btn btn-primary">Browse Listings</a>
+        <a href="list-property.html" class="btn btn-outline">List Your Property — Free</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,200+</strong><span>Active Listings</span></div>
+        <div><strong>15</strong><span>Districts Covered</span></div>
+        <div><strong>8,500+</strong><span>Happy Clients</span></div>
+        <div><strong>9 yrs</strong><span>In Business</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="search-card">
+    <div class="search-tabs" id="searchTabs">
+      <button class="search-tab active" data-purpose="any">All</button>
+      <button class="search-tab" data-purpose="sale">For Sale</button>
+      <button class="search-tab" data-purpose="rent">For Rent</button>
+      <button class="search-tab" data-purpose="lease">For Lease</button>
+      <button class="search-tab" data-purpose="sublet">For Sublet</button>
+    </div>
+    <form class="search-grid" id="heroSearchForm">
+      <div class="field">
+        <label for="q">Location or Keyword</label>
+        <input type="text" id="q" name="q" placeholder="e.g. Kololo, Naguru, Kampala Road">
+      </div>
+      <div class="field">
+        <label for="type">Property Type</label>
+        <select id="type" name="type">
+          <option value="any">Any Type</option>
+          <option value="House">House</option>
+          <option value="Apartment">Apartment</option>
+          <option value="Villa">Villa</option>
+          <option value="Land">Land</option>
+          <option value="Commercial">Commercial</option>
+          <option value="Studio">Studio</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="beds">Bedrooms</label>
+        <select id="beds" name="beds">
+          <option value="any">Any</option>
+          <option value="1">1+</option>
+          <option value="2">2+</option>
+          <option value="3">3+</option>
+          <option value="4">4+</option>
+          <option value="5">5+</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Search</button>
+    </form>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">What are you looking for?</span>
+      <h2>Browse by category</h2>
+      <p>Whether you're buying, renting, leasing commercial space, or subletting short-term — Broker has you covered.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card">
+        <div class="cat-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/></svg></div>
+        <h3>For Sale</h3>
+        <p>Houses, villas, apartments and land ready to buy across Uganda.</p>
+        <a href="listings.html?purpose=sale">View listings →</a>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 21V9h6v12"/></svg></div>
+        <h3>For Rent</h3>
+        <p>Monthly rentals from studios to executive family homes.</p>
+        <a href="listings.html?purpose=rent">View listings →</a>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18v13H3z"/><path d="M8 7V4h8v3"/></svg></div>
+        <h3>For Lease</h3>
+        <p>Commercial offices, retail shops and warehouses to lease.</p>
+        <a href="listings.html?purpose=lease">View listings →</a>
+      </div>
+      <div class="cat-card">
+        <div class="cat-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg></div>
+        <h3>For Sublet</h3>
+        <p>Short-term subletting options for flexible living arrangements.</p>
+        <a href="listings.html?purpose=sublet">View listings →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head" style="display:flex; align-items:flex-end; justify-content:space-between; width:100%; max-width:none;">
+      <div>
+        <span class="eyebrow">Hand-picked</span>
+        <h2>Featured Properties</h2>
+      </div>
+      <a href="listings.html" class="btn btn-ghost btn-sm">View All Listings</a>
+    </div>
+    <div class="listing-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<section class="section bg-surface">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Why Broker</span>
+      <h2>The trusted way to deal in property</h2>
+      <p>We make listing, discovering and closing on property in Uganda simple, transparent and secure.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6z"/></svg></div>
+        <div><h3>Verified Listings</h3><p>Every listing is reviewed by our team before it goes live, reducing fraud and wasted visits.</p></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <div><h3>Fast, Free Listing</h3><p>Post your property for sale, rent, lease or sublet in minutes, completely free.</p></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <div><h3>Nationwide Coverage</h3><p>From Kampala's suburbs to upcountry towns, we cover property across Uganda.</p></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m2 12 5 5 15-15"/></svg></div>
+        <div><h3>Dedicated Agents</h3><p>Our experienced agents guide you from first viewing to signed agreement.</p></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+        <div><h3>Flexible Deal Types</h3><p>Sale, rent, lease or sublet — all handled under one simple platform.</p></div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92V20a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.05 4.18 2 2 0 0 1 4 2h3.09a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.1 9.63a16 16 0 0 0 6 6l1.17-1.17a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><h3>Always Reachable</h3><p>Call or WhatsApp <a href="tel:+256785986846">0785 986 846</a> — real people, real answers.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>Ready to list your property?</h2>
+        <p>Reach thousands of buyers and tenants across Uganda — listing is fast and free.</p>
+      </div>
+      <a href="list-property.html" class="btn btn-primary">List Your Property Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-surface">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What our clients say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"Broker sold our Kololo home in under a month. The listing process was quick and the agent kept us updated at every step."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">JM</div>
+          <div><strong>John Mukasa</strong><span>Property Seller, Kololo</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"I found a fully furnished apartment to sublet within days. Everything I saw on the site matched reality — no surprises."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">AK</div>
+          <div><strong>Aisha Kirabo</strong><span>Tenant, Bugolobi</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="quote">"We leased our warehouse space through Broker to a serious logistics company. Professional service from start to finish."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">DT</div>
+          <div><strong>Denis Tumusiime</strong><span>Landlord, Nakawa</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+          Broker<span class="dot">.</span>
+        </a>
+        <p>Uganda's modern marketplace for property sale, rent, lease and sublet listings — built to connect sellers and buyers with confidence.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="listings.html">Browse Listings</a></li>
+          <li><a href="list-property.html">List Your Property</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Property Types</h4>
+        <ul class="footer-links">
+          <li><a href="listings.html?purpose=sale">For Sale</a></li>
+          <li><a href="listings.html?purpose=rent">For Rent</a></li>
+          <li><a href="listings.html?purpose=lease">For Lease</a></li>
+          <li><a href="listings.html?purpose=sublet">For Sublet</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li>📞 <a href="tel:+256785986846">0785 986 846</a></li>
+          <li>✉ <a href="mailto:info@broker.com">info@broker.com</a></li>
+          <li>📍 Plot 14, Kampala Road, Kampala, Uganda</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Broker. All rights reserved.</span>
+      <span>Made for property seekers across Uganda 🇺🇬 · <a href="admin.html" style="color:inherit; opacity:0.6;">Staff Login</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  function propertyCardHTML(p) {
+    return `
+      <a href="listing-detail.html?id=${p.id}" class="property-card">
+        <div class="property-media">
+          <img src="${p.images[0]}" alt="${p.title}" loading="lazy">
+          <span class="tag ${p.purpose}">${PURPOSE_LABELS[p.purpose]}</span>
+          ${p.featured ? '<span class="tag-featured">Featured</span>' : ''}
+        </div>
+        <div class="property-body">
+          <div class="property-price">${formatPrice(p)}</div>
+          <div class="property-title">${p.title}</div>
+          <div class="property-location">📍 ${p.location}, ${p.district}</div>
+          <div class="property-meta">
+            ${p.beds ? `<span>🛏 ${p.beds} Beds</span>` : ''}
+            ${p.baths ? `<span>🛁 ${p.baths} Baths</span>` : ''}
+            <span>📐 ${p.size} ${p.sizeUnit}</span>
+          </div>
+        </div>
+      </a>`;
+  }
+
+  const featured = PROPERTIES.filter(p => p.featured).slice(0, 6);
+  document.getElementById('featuredGrid').innerHTML = featured.map(propertyCardHTML).join('');
+
+  // Hero search tabs
+  let activePurpose = 'any';
+  document.querySelectorAll('#searchTabs .search-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('#searchTabs .search-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      activePurpose = tab.dataset.purpose;
+    });
+  });
+
+  document.getElementById('heroSearchForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const q = document.getElementById('q').value;
+    const type = document.getElementById('type').value;
+    const beds = document.getElementById('beds').value;
+    const params = new URLSearchParams();
+    if (activePurpose !== 'any') params.set('purpose', activePurpose);
+    if (type !== 'any') params.set('type', type);
+    if (beds !== 'any') params.set('beds', beds);
+    if (q) params.set('q', q);
+    window.location.href = 'listings.html?' + params.toString();
+  });
+</script>
+</body>
+</html>
